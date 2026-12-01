@@ -127,7 +127,7 @@ export class DetallesComponent implements OnInit{
         nuevosPuntosYcantidadesEditar.push(fila);
       }
     } else {
-      for (let i = 15; i <= 32.5; i += 0.5) {
+      for (let i = 12; i <= 32.5; i += 0.5) {
         let vista = i % 1 === 0 ? i.toString() : '1/2';
         let punto = i.toFixed(2);
         let cantidad = datosObj.hasOwnProperty(punto) ? datosObj[punto] : 0;
@@ -166,7 +166,7 @@ export class DetallesComponent implements OnInit{
           this.puntosYcantidades.push({punto: punto, vista: i.toString(), cantidad: cantidad});
         }
       } else {
-        for (let i = 15; i <= 32.5; i += 0.5) {
+        for (let i = 12; i <= 32.5; i += 0.5) {
           let punto = i.toFixed(2);
           let vista = i % 1 === 0 ? i.toString() : '1/2';
           let cantidad = datosObj.hasOwnProperty(punto) ? datosObj[punto] : '-';

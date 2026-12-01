@@ -31,57 +31,65 @@ export class CrearOrdenCompraComponent implements OnInit{
   cliente_id: number | null = null;
 
   noHormas: boolean = false;
-
-  puntosYcantidades = [
-    [
-      { vista:'15', punto: 15, cantidad: 0},
-      { vista:'1/2', punto: 15.5, cantidad: 0},
-      { vista:'16', punto: 16, cantidad: 0},
-      { vista:'1/2', punto: 16.5, cantidad: 0},
-      { vista:'17', punto: 17, cantidad: 0},
-      { vista:'1/2', punto: 17.5, cantidad: 0},
-    ],
-    [
-      { vista:'18',  punto: 18, cantidad: 0},
-      { vista:'1/2', punto: 18.5, cantidad: 0},
-      { vista:'19', punto: 19, cantidad: 0},
-      { vista:'1/2', punto: 19.5, cantidad: 0},
-      { vista:'20', punto: 20, cantidad: 0},
-      { vista:'1/2',  punto: 20.5, cantidad: 0},
-    ],
-    [
-      { vista:'21', punto: 21, cantidad: 0},
-      { vista:'1/2', punto: 21.5, cantidad: 0},
-      { vista:'22', punto: 22, cantidad: 0},
-      { vista:'1/2', punto: 22.5, cantidad: 0},
-      { vista:'23', punto: 23, cantidad: 0},
-      { vista:'1/2', punto: 23.5, cantidad: 0},
-    ],
-    [
-      { vista:'24', punto: 24, cantidad: 0},
-      { vista:'1/2', punto: 24.5, cantidad: 0},
-      { vista:'25', punto: 25, cantidad: 0},
-      { vista:'1/2', punto: 25.5, cantidad: 0},
-      { vista:'26', punto: 26, cantidad: 0},
-      { vista:'1/2', punto: 26.5, cantidad: 0},
-    ],
-    [
-      { vista:'27',  punto: 27, cantidad: 0},
-      { vista:'1/2', punto: 27.5, cantidad: 0},
-      { vista:'28', punto: 28, cantidad: 0},
-      { vista:'1/2', punto: 28.5, cantidad: 0},
-      { vista:'29', punto: 29, cantidad: 0},
-      { vista:'1/2', punto: 29.5, cantidad: 0},
-    ],
-    [
-      { vista:'30', punto: 30, cantidad: 0},
-      { vista:'1/2', punto: 30.5, cantidad: 0},
-      { vista:'31', punto: 31, cantidad: 0},
-      { vista:'1/2', punto: 31.5, cantidad: 0},
-      { vista:'32', punto: 32, cantidad: 0},
-      { vista:'1/2', punto: 32.5, cantidad: 0},
-    ]
-  ];
+  
+puntosYcantidades = [
+  [
+    { vista: '12', punto: 12, cantidad: 0 },
+    { vista: '1/2', punto: 12.5, cantidad: 0 },
+    { vista: '13', punto: 13, cantidad: 0 },
+    { vista: '1/2', punto: 13.5, cantidad: 0 },
+    { vista: '14', punto: 14, cantidad: 0 },
+    { vista: '1/2', punto: 14.5, cantidad: 0 },
+  ],
+  [
+    { vista: '15', punto: 15, cantidad: 0 },
+    { vista: '1/2', punto: 15.5, cantidad: 0 },
+    { vista: '16', punto: 16, cantidad: 0 },
+    { vista: '1/2', punto: 16.5, cantidad: 0 },
+    { vista: '17', punto: 17, cantidad: 0 },
+    { vista: '1/2', punto: 17.5, cantidad: 0 },
+  ],
+  [
+    { vista: '18', punto: 18, cantidad: 0 },
+    { vista: '1/2', punto: 18.5, cantidad: 0 },
+    { vista: '19', punto: 19, cantidad: 0 },
+    { vista: '1/2', punto: 19.5, cantidad: 0 },
+    { vista: '20', punto: 20, cantidad: 0 },
+    { vista: '1/2', punto: 20.5, cantidad: 0 },
+  ],
+  [
+    { vista: '21', punto: 21, cantidad: 0 },
+    { vista: '1/2', punto: 21.5, cantidad: 0 },
+    { vista: '22', punto: 22, cantidad: 0 },
+    { vista: '1/2', punto: 22.5, cantidad: 0 },
+    { vista: '23', punto: 23, cantidad: 0 },
+    { vista: '1/2', punto: 23.5, cantidad: 0 },
+  ],
+  [
+    { vista: '24', punto: 24, cantidad: 0 },
+    { vista: '1/2', punto: 24.5, cantidad: 0 },
+    { vista: '25', punto: 25, cantidad: 0 },
+    { vista: '1/2', punto: 25.5, cantidad: 0 },
+    { vista: '26', punto: 26, cantidad: 0 },
+    { vista: '1/2', punto: 26.5, cantidad: 0 },
+  ],
+  [
+    { vista: '27', punto: 27, cantidad: 0 },
+    { vista: '1/2', punto: 27.5, cantidad: 0 },
+    { vista: '28', punto: 28, cantidad: 0 },
+    { vista: '1/2', punto: 28.5, cantidad: 0 },
+    { vista: '29', punto: 29, cantidad: 0 },
+    { vista: '1/2', punto: 29.5, cantidad: 0 },
+  ],
+  [
+    { vista: '30', punto: 30, cantidad: 0 },
+    { vista: '1/2', punto: 30.5, cantidad: 0 },
+    { vista: '31', punto: 31, cantidad: 0 },
+    { vista: '1/2', punto: 31.5, cantidad: 0 },
+    { vista: '32', punto: 32, cantidad: 0 },
+    { vista: '1/2', punto: 32.5, cantidad: 0 },
+  ],
+];
 
   puntosYcantidadesCondorin =
   [

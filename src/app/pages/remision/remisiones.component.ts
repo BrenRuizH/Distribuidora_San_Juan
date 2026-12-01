@@ -80,6 +80,14 @@ export class RemisionesComponent implements OnInit {
   inicializarPuntosYCantidades(): void {
     this.puntosYcantidades = [
       [
+      { vista: '12', punto: 12, cantidad: 0 },
+      { vista: '1/2', punto: 12.5, cantidad: 0 },
+      { vista: '13', punto: 13, cantidad: 0 },
+      { vista: '1/2', punto: 13.5, cantidad: 0 },
+      { vista: '14', punto: 14, cantidad: 0 },
+      { vista: '1/2', punto: 14.5, cantidad: 0 },
+      ],
+      [
         { vista: '15', punto: 15, cantidad: 0 },
         { vista: '1/2', punto: 15.5, cantidad: 0 },
         { vista: '16', punto: 16, cantidad: 0 },
@@ -490,7 +498,7 @@ export class RemisionesComponent implements OnInit {
     });
 
     let tablaHtml = '';
-    let puntoInicio = 15;
+    let puntoInicio = 12;
 
     while (puntoInicio <= 32) {
       // Fila para puntos enteros
@@ -672,7 +680,7 @@ export class RemisionesComponent implements OnInit {
 
   obtenerPuntosYCantidadesActualizados(): any[] {
     const puntosYcantidadesActualizados = [];
-    let puntoInicio = 15;
+    let puntoInicio = 12;
     while (puntoInicio <= 32.5) {
       const inputElement = document.getElementById(
         `punto_${puntoInicio}`,
